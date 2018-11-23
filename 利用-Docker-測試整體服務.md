@@ -6,7 +6,7 @@
 * Docker Compose 1.23+
 
 ## 安裝步驟
-`
+```
 # 取得整個專案 Source Code
 git clone https://github.com/SenseTW/sensetw.git
 
@@ -15,7 +15,7 @@ cd sensetw/builder/docker
 
 # 啟動
 docker-compose up
-`
+```
 
 ## 如何存取本地端服務
 * FRONT: http://localhost:8888
@@ -24,10 +24,10 @@ docker-compose up
 * IMAGE PROXY: http://localhost:6600
 
 ## 清理 Docker Compose 環境
-`
+```
 # 關閉服務
 docker-compose down --rmi 'all' -v
 
 # 清理 Docker Image
 docker rmi $(docker images -a -q)
-`
+```
