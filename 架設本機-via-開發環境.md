@@ -8,9 +8,17 @@
 
 ## 系統需求
 * nodejs v6+
-* python 2.7+
+* python 2.7 with virtualenv
 
 ## 安裝步驟
+我們建議 via 運作在 virtualenv 之下，所以若本機端沒有安裝，請參考我們提供的架設方式
+```
+easy_install virtualenv
+virtualenv via-sense
+cd via-sense
+source bin/activate
+```
+
 ```
 # 安裝及啟動 client
 git clone https://github.com/SenseTW/client.git
@@ -22,5 +30,6 @@ gulp watch
 # 安裝及啟動 via
 git clone https://github.com/SenseTW/via.git
 cd via
+pip install --no-cache-dir -r requirements.txt
 make serve
 ```
