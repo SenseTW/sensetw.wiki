@@ -4,6 +4,7 @@
   * [via](https://github.com/SenseTW/via)
   * [client](https://github.com/SenseTW/client)
   * [pywb](https://github.com/SenseTW/pywb)
+* 目前提供的測試環境會直接接入 SenseTW 線上環境
 
 ## 系統需求
 * nodejs v6+
