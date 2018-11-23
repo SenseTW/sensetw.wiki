@@ -31,3 +31,16 @@ docker-compose down --rmi 'all' -v
 # 清理 Docker Image
 docker rmi $(docker images -a -q)
 ```
+
+## 設定細節
+* Backend 服務都利用環境變數來決定服務如何串聯，僅需要修改環境變數即可。以下是環境變數的檔案清單：
+  * Backend: sensemap.env
+  * SMO: sensemap-smo.env
+  * Database: pg.env
+  * ImageProxy: nginx.imageproxy.env
+
+* 假如需要測試 nginx 環境, 可直接修改 nginx 設定檔
+  * nginx: nginx.conf
+  * ImageProxy: nginx.imageproxy.conf
+
+* Frontend 服務是在編譯時期帶入參數，Front 在修改環境變數之後 **需要重新編譯 Docker Image** 。 Frontend 的編譯參數放在 docker-compose.yaml 內
