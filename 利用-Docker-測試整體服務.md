@@ -1,5 +1,11 @@
 ## 前情提要
-我們可以在 Docker 測試 sense 的整體服務，以供開發者可以輕鬆地在本機架設所有環境。所有的部屬資料採用 Docker Composer 實作，並分離 Environment Variable，以供開發者可以輕鬆的架設整體環境
+我們可以在 Docker 測試 sense 的整體服務，以供開發者可以輕鬆地在本機架設所有環境。所有的部屬資料採用 Docker Composer 實作，並分離 Environment Variable，以供開發者可以輕鬆的架設整體環境。我們的環境包含著以下服務
+* Database (PostgreSQL)
+* Web Server (nginx)
+* Image Proxy (nginx)
+* SMO
+* Backend Server
+* Frontend Static File (包含在 Backend Server 內)
 
 ## 系統需求
 * Docker CE 18.09+
@@ -43,4 +49,4 @@ docker rmi $(docker images -a -q)
   * nginx: nginx.conf
   * ImageProxy: nginx.imageproxy.conf
 
-* Frontend 服務是在編譯時期帶入參數，Front 在修改環境變數之後 **需要重新編譯 Docker Image** 。 Frontend 的編譯參數放在 docker-compose.yaml 內
+* Frontend 服務是在編譯時期帶入參數，Front 在修改環境變數之後 **需要重新編譯 Docker Image** 。 Frontend 的編譯參數放在 docker-compose.yaml 的 [sensemap build 區段](https://github.com/SenseTW/sensetw/blob/e1963a85568076446b6d2bbc6207aacc8d211688/builder/docker/docker-compose.yml#L47)
