@@ -146,6 +146,8 @@ REACT_APP_SENSEMAP_API_ROOT=http://localhost:8000 yarn start
 
 The `REACT_APP_SENSEMAP_API_ROOT` variable should point to the location of your `sensemap-backend`.
 
+### Entrypoints to frontend codebase
+
 ## Setup web clipper
 
 Development flow
