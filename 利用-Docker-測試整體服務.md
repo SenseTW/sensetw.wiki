@@ -1,4 +1,3 @@
-# 利用 Docker 測試整體服務
 ## 前情提要
 我們可以在 Docker 測試 sense 的整體服務，以供開發者可以輕鬆地在本機架設所有環境。所有的部屬資料採用 Docker Composer 實作，並分離 Environment Variable，以供開發者可以輕鬆的架設整體環境
 
