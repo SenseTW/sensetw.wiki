@@ -34,7 +34,7 @@
 - Introduction to codebase
   - Backend/SMO
   - Frontend
-  - Deployment (彥文)
+  - [如何處理部署](https://github.com/SenseTW/sensetw/wiki/%E5%A6%82%E4%BD%95%E8%99%95%E7%90%86%E9%83%A8%E7%BD%B2)
   - Graph API (?)
 - 如何送 pull request
 - Production 架設
