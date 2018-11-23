@@ -37,7 +37,7 @@
   - Frontend
   - [如何處理部署設定](https://github.com/SenseTW/sensetw/wiki/%E5%A6%82%E4%BD%95%E8%99%95%E7%90%86%E9%83%A8%E7%BD%B2%E8%A8%AD%E5%AE%9A)
   - Graph API (?)
-- 如何送 pull request
+- [如何送 Pull Request](https://github.com/SenseTW/sensetw/wiki/on-boarding#pull-request-and-code-review)
 - Production 架設
   - Google Cloud
 - 環境變數清單及作用
