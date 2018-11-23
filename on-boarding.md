@@ -114,6 +114,38 @@ The reason behind this design is explain in detail in [architecture](architectur
 
 ## Setup frontend
 
+We recommend using [yarn](https://yarnpkg.com) to manage web frontend packages.
+
+### Install yarn
+
+#### Homebrew
+
+```
+brew install yarn
+```
+
+#### MacPorts
+
+```
+sudo port install yarn
+```
+
+You can check the yarn [Installation](https://yarnpkg.com/en/docs/install) section for other instructions.
+
+### Install dependencies
+
+```
+yarn install
+```
+
+### Run frontend
+
+```
+REACT_APP_SENSEMAP_API_ROOT=http://localhost:8000 yarn start
+```
+
+The `REACT_APP_SENSEMAP_API_ROOT` variable should point to the location of your `sensemap-backend`.
+
 ## Setup web clipper
 
 Development flow
