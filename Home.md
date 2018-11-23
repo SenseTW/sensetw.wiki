@@ -37,7 +37,6 @@
   - Deployment (彥文)
   - Graph API (?)
 - 如何送 pull request
-- Production 架設 (彥文)
+- Production 架設
+  - Google Cloud
 - 環境變數清單及作用
-
-## 雲端架構
