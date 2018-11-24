@@ -17,7 +17,8 @@
 
 ## 設定 Network
 
-## 建立編譯環境
+## 建立自動化編譯環境
+* 自動化編譯環境會監控 Git Tag 來決定是否要自動編譯
 * 參考 [Google Cloud Build 文件建立](https://cloud.google.com/cloud-build/docs/)
 * SenseTW
    * 由 tag v.* Trigger
@@ -26,3 +27,9 @@
       * _CLOUDSDK_COMPUTE_ZONE 為 Google Kubernetes Engine Cluster 位於的 Zone
       * _CLOUDSDK_CONTAINER_CLUSTER 為 Google Kubernetes Engine Cluster 的 Name
       * 其他環境變數參考 [[如何處理部署設定及程序#環境變數]]
+* [Client](https://github.com/SenseTW/client)
+   * 由 tag v.* Trigger
+   * Cloudbuild.yaml 位於 gcloud/cloudbuild.release.yaml
+* [via](https://github.com/SenseTW/via)
+   * 由 tag v.* Trigger
+   * Cloudbuild.yaml 位於 gcloud/cloudbuild.release.yaml
