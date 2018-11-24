@@ -118,11 +118,19 @@ We recommend using [yarn](https://yarnpkg.com) to manage web frontend packages.
 
 ### Install yarn
 
+#### npm
+
+```
+npm i -g yarn
+```
+
 #### Homebrew
 
 ```
-brew install yarn
+brew install yarn --without-node
 ```
+
+Because we have already installed `node` via `nvm`.
 
 #### MacPorts
 
