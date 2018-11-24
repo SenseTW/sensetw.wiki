@@ -17,7 +17,7 @@
 
 ## 設定 Network
 
-## 建立自動化編譯環境
+## 建立自動化編譯環境及部署
 * 自動化編譯環境會監控 Git Tag 來決定是否要自動編譯
 * 參考 [Google Cloud Build 文件建立](https://cloud.google.com/cloud-build/docs/)
 * SenseTW
