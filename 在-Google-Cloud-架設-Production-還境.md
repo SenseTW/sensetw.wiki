@@ -39,7 +39,7 @@
 digraph G {
   "Docker Build SenseTW" -> "Commit SenseTW Docker"
   "Commit SenseTW Docker" -> "Docker Build SMO"
-   "Docker Build SMO" -> "Commit SMO Docker"
+  "Docker Build SMO" -> "Commit SMO Docker"
   "Commit SMO Docker" -> "Generate K8s Config"
   "Generate K8s Config" -> "Deploy to GKE"
 }
