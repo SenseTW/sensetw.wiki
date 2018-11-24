@@ -35,6 +35,7 @@
    * Cloudbuild.yaml 位於 gcloud/cloudbuild.release.yaml
 
 ## Cloud Bild 部署流程
+```graphviz
 digraph G {
   "Docker Build SenseTW" -> "Commit SenseTW Docker"
   "Commit SenseTW Docker" -> "Docker Build SMO"
@@ -42,3 +43,5 @@ digraph G {
   "Commit SMO Docker" -> "Generate K8s Config"
   "Generate K8s Config" -> "Deploy to GKE"
 }
+```
+![Cloud Build Procedure](cloudbuild-production.svg)
