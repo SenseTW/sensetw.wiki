@@ -33,3 +33,12 @@
 * [via](https://github.com/SenseTW/via)
    * 由 tag v.* Trigger
    * Cloudbuild.yaml 位於 gcloud/cloudbuild.release.yaml
+
+## Cloud Bild 部署流程
+digraph G {
+  "Docker Build SenseTW" -> "Commit SenseTW Docker"
+  "Commit SenseTW Docker" -> "Docker Build SMO"
+   "Docker Build SMO" -> "Commit SMO Docker"
+  "Commit SMO Docker" -> "Generate K8s Config"
+  "Generate K8s Config" -> "Deploy to GKE"
+}
