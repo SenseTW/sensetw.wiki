@@ -38,6 +38,7 @@
   - [[如何處理部署設定及程序]]
   - Graph API (?)
 - [[如何送 Pull Request|on-boarding#pull-request-and-code-review]]
-- Production 架設
-  - Google Cloud
+- 於 Google Cloud 架設 SenseTW
+  - [[在 Google Cloud 架設 Production 還境]]
+  - [[在 Google Cloud 架設 Staging 環境]]
 - 環境變數清單及作用
