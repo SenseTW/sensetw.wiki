@@ -35,7 +35,7 @@
   - [[系統架構|architecture]]
   - [[Backend/SMO|on-boarding#entrypoints-to-backend-codebase]]
   - [[網頁前端|on-boarding#entrypoints-to-frontend-codebase]]
-  - [[如何處理部署設定]]
+  - [[如何處理部署設定及程序]]
   - Graph API (?)
 - [[如何送 Pull Request|on-boarding#pull-request-and-code-review]]
 - Production 架設
