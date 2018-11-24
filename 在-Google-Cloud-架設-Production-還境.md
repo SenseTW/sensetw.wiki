@@ -14,3 +14,7 @@
 
 ## 啟用 Cluster
 * 參考 [Google Kubernetes Engine 文件建立 Cluster](https://cloud.google.com/kubernetes-engine/docs/)
+
+## 設定 Network
+
+## 建立編譯環境
