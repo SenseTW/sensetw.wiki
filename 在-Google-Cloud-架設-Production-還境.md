@@ -44,4 +44,4 @@ digraph G {
   "Generate K8s Config" -> "Deploy to GKE"
 }
 ```
-![Cloud Build Procedure](cloudbuild-production.svg)
+![Cloud Build Procedures](cloudbuild-production.svg)
