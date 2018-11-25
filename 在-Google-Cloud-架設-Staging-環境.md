@@ -5,6 +5,7 @@
    * {NAME}.staging.sense.tw 為 {NAME} Branch
    * API 則為 stagins.api.sense.tw 及 {NAME}.staging.api.sense.tw
 * via 僅有唯一的 Master Branch，其為 staging.via.sense.tw
+* 所有 Staging Service 皆會取得最新的 Database 備份後，製作自己的 Database 環境，並採用 Memory 儲存 Session
 
 ## 設定 Network
 ```graphviz
