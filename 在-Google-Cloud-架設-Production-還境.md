@@ -88,7 +88,7 @@ digraph G {
 ```
 ![Cloud Build Procedures](cloudbuild-prodution.svg)
 
-## Kubernetes 架構
+## 附註：Kubernetes 架構
 ```graphviz
 digraph G {
     "node0" [
