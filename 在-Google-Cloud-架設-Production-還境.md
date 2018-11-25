@@ -16,6 +16,36 @@
 * 參考 [Google Kubernetes Engine 文件建立 Cluster](https://cloud.google.com/kubernetes-engine/docs/)
 
 ## 設定 Network
+```graphviz
+digraph G {
+    "node0" [
+        label = "User"
+        shape = "record"
+        gradientangle="90"
+    ];
+    "node1" [
+        label = "<f0>Cloud CDN | <f1>Cloud \lLoad Balancing"
+        shape = "record"
+        gradientangle="90"
+    ];
+    
+    subgraph cluster_gke {
+        label="GKE Cluster"
+        labelloc="b"
+
+        sensemap[label="Sensemap\nport/30600"]
+        fileserver[label="File Server\nport/30480"]
+        via[label="VIA\nport/30100"]
+    }
+    
+    "node0" -> "node1":f0 [
+        id = 0
+    ];
+    
+    "node1":f1 -> sensemap,via,fileserver
+}
+```
+![Network Architecture](network-arch.svg)
 
 ## 建立自動化編譯環境及部署
 * 自動化編譯環境會監控 Git Tag 來決定是否要自動編譯
