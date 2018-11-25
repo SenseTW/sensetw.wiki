@@ -1,0 +1,116 @@
+## 所需服務
+Staging 環境與 Production 環境完全相仿，所以這份文件僅提供差異之處，請先閱讀 [[在 Google Cloud 架設 Production 還境]]
+
+## 設定 Network
+```graphviz
+digraph G {
+    "node0" [
+        label = "User"
+        shape = "record"
+        gradientangle="90"
+    ];
+    "node1" [
+        label = "<f0>Cloud CDN | <f1>Cloud \lLoad Balancing"
+        shape = "record"
+        gradientangle="90"
+    ];
+
+    subgraph cluster_gke {
+        label="GKE Cluster"
+        labelloc="b"
+
+        via[label="VIA\-Staging\nport/30100"]
+        proxy[label="Staging Proxy\nport/30606"]
+    }
+
+    "node0" -> "node1":f0 [
+        id = 0
+    ];
+
+    "node1":f1 -> via,proxy
+}
+```
+![Staging Network Arch](network-arch-staging.svg)
+
+* DNS 設定規範
+   * staging.via.sense.tw
+   * staging.seanse.tw
+   * staging.api.sense.tw
+   * *.staging.sense.tw
+   * *.staging.api.sense.tw
+* GKE Cluster
+   * 參考 [Firewall Rule](https://cloud.google.com/vpc/docs/firewalls) 放行 30606, 30101 兩個 Port
+   * 參考 [Instance Group](https://cloud.google.com/compute/docs/instance-groups/#instance_groups_and_load_balancing) 設置 Port Name Mapping 放行 30606,30101 三個 Port
+* Cloud Load Balancing / Cloud CDN
+   * 參考 [Google Cloud Load Balancing](https://cloud.google.com/load-balancing/docs/) 文件，建立
+      * 針對兩個 Port 建立 Backend Service
+      * 設定 DNS 到不同的 Backend Service
+   * 參考 [Creating Health Check](https://cloud.google.com/load-balancing/docs/health-checks) 針對兩個 Port 分別建立
+      * Protocol: HTTP
+      * Path: /health
+* 設定 DNS 到 Cloud Load Balancing IP Address
+
+## 建立自動化編譯環境及部署
+* 自動化編譯環境會監控 Git Commit 來決定是否要自動編譯
+* 參考 [Google Cloud Build 文件建立](https://cloud.google.com/cloud-build/docs/)
+* SenseTW
+   * 由 Push to any Branch Trigger
+   * Cloudbuild.yaml 位於 builder/cloudbuild/sensemap-stage.yaml
+   * 環境變數
+      * _CLOUDSDK_COMPUTE_ZONE 為 Google Kubernetes Engine Cluster 位於的 Zone
+      * _CLOUDSDK_CONTAINER_CLUSTER 為 Google Kubernetes Engine Cluster 的 Name
+      * 其他環境變數參考 [[如何處理部署設定及程序#環境變數]]
+* [Client](https://github.com/SenseTW/client)
+   * 由 Push to *master* Branch Trigger
+   * Cloudbuild.yaml 位於 gcloud/cloudbuild.stage.yaml
+* [via](https://github.com/SenseTW/via)
+   * 由 Push to *master* Branch Trigger
+   * Cloudbuild.yaml 位於 gcloud/cloudbuild.stage.yaml
+
+## 附註：Kubernetes 架構
+```graphviz
+digraph G {
+    "node0" [
+        label = "Cloud \lLoad Balancing"
+        shape = "record"
+        gradientangle="90"
+    ];
+    subgraph cluster_kubernetes {
+        label="GKE Cluster"
+        labelloc="b"
+    
+        subgraph cluster_gkeservice {
+            label="Service"
+            labelloc="b"
+    
+            proxy[label="staging-proxy\nport/30606"]
+            sensemapService[label="sensemap-staging-\n{BRANCH_NAME}\nport/30600"]
+            viaService[label="viaserver\-stage\nport/30101"]
+            
+            proxy -> sensemapService
+
+        }
+        
+        subgraph cluster_sensemap {
+            label="Sensemap Workload (Port/6000)"
+            labelloc="b"
+            
+            sensemapPods0
+            sensemapPods1
+        }
+        
+        subgraph cluster_via {
+            label="via Workload (Port/19080)"
+            labelloc="b"
+            
+            viaPods0
+        }
+    }
+
+    
+    node0 -> proxy,viaService
+    viaService -> viaPods0
+    sensemapService -> sensemapPods0,sensemapPods1
+}
+```
+![Inside Staging Architecture](k8s-staging.svg)
