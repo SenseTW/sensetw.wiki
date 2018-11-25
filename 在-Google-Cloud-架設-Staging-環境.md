@@ -1,5 +1,10 @@
-## 所需服務
-Staging 環境與 Production 環境完全相仿，所以這份文件僅提供差異之處，請先閱讀 [[在 Google Cloud 架設 Production 還境]]
+## 前情提要
+* Staging 環境與 Production 環境完全相仿，所以這份文件僅提供差異之處，請先閱讀 [[在 Google Cloud 架設 Production 還境]]
+* 我們針對 Staging 的設計是每一個 Branch 都會有自己的 Staging Service 規則如下
+   * staging.sense.tw 為 Master Branch
+   * {NAME}.staging.sense.tw 為 {NAME} Branch
+   * API 則為 stagins.api.sense.tw 及 {NAME}.staging.api.sense.tw
+* via 僅有唯一的 Master Branch，其為 staging.via.sense.tw
 
 ## 設定 Network
 ```graphviz
