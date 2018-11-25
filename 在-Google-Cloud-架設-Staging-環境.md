@@ -65,7 +65,7 @@ digraph G {
    * 環境變數
       * _CLOUDSDK_COMPUTE_ZONE 為 Google Kubernetes Engine Cluster 位於的 Zone
       * _CLOUDSDK_CONTAINER_CLUSTER 為 Google Kubernetes Engine Cluster 的 Name
-      * 其他環境變數參考 [[如何處理部署設定及程序#環境變數]]
+      * 其他環境變數參考 [[如何處理部署設定及程序#環境變數]]，但無需設定 REDIS 相關
 * [Client](https://github.com/SenseTW/client)
    * 由 Push to *master* Branch Trigger
    * Cloudbuild.yaml 位於 gcloud/cloudbuild.stage.yaml
