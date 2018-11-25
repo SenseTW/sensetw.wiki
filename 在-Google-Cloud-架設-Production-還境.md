@@ -125,7 +125,7 @@ digraph G {
         }
     
         subgraph cluster_fileserver {
-            label="File Server Workload (Port/2000)"
+            label="File Server Workload (Port/4000)"
             labelloc="b"
             
             fileserverPods0
