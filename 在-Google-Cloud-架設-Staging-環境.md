@@ -19,7 +19,7 @@ digraph G {
         label="GKE Cluster"
         labelloc="b"
 
-        via[label="VIA\-Staging\nport/30100"]
+        via[label="VIA\-Staging\nport/30101"]
         proxy[label="Staging Proxy\nport/30606"]
     }
 
