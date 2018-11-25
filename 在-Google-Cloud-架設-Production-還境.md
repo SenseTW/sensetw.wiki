@@ -1,5 +1,5 @@
 ## 所需服務
-* Google Kubernetes Engine
+* Google Kubernetes Engine (GKE)
 * Google CloudSQL for PostgresSQL
 * Google Memorystore for Redis
 * Google Cloud Storage
@@ -16,6 +16,48 @@
 * 參考 [Google Kubernetes Engine 文件建立 Cluster](https://cloud.google.com/kubernetes-engine/docs/)
 
 ## 設定 Network
+```graphviz
+digraph G {
+    "node0" [
+        label = "User"
+        shape = "record"
+        gradientangle="90"
+    ];
+    "node1" [
+        label = "<f0>Cloud CDN | <f1>Cloud \lLoad Balancing"
+        shape = "record"
+        gradientangle="90"
+    ];
+    
+    subgraph cluster_gke {
+        label="GKE Cluster"
+        labelloc="b"
+
+        sensemap[label="Sensemap\nport/30600"]
+        fileserver[label="File Server\nport/30480"]
+        via[label="VIA\nport/30100"]
+    }
+    
+    "node0" -> "node1":f0 [
+        id = 0
+    ];
+    
+    "node1":f1 -> sensemap,via,fileserver
+}
+```
+![Network Architecture](network-arch.svg)
+
+* GKE Cluster
+   * 參考 [Firewall Rule](https://cloud.google.com/vpc/docs/firewalls) 放行 30600, 30480, 30100 三個 Port
+   * 參考 [Instance Group](https://cloud.google.com/compute/docs/instance-groups/#instance_groups_and_load_balancing) 設置 Port Name Mapping 放行 30600, 30480, 30100 三個 Port
+* Cloud Load Balancing / Cloud CDN
+   * 參考 [Google Cloud Load Balancing](https://cloud.google.com/load-balancing/docs/) 文件，建立
+      * 針對三個 Port 建立 Backend Service
+      * 設定 DNS 到不同的 Backend Service
+   * 參考 [Creating Health Check](https://cloud.google.com/load-balancing/docs/health-checks) 針對三個 Port 分別建立
+      * Protocol: HTTP
+      * Path: /health
+* 設定 DNS 到 Cloud Load Balancing IP Address
 
 ## 建立自動化編譯環境及部署
 * 自動化編譯環境會監控 Git Tag 來決定是否要自動編譯
