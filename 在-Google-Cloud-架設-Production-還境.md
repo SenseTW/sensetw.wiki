@@ -87,3 +87,57 @@ digraph G {
 }
 ```
 ![Cloud Build Procedures](cloudbuild-prodution.svg)
+
+## 附註：Kubernetes 架構
+```graphviz
+digraph G {
+    "node0" [
+        label = "Cloud \lLoad Balancing"
+        shape = "record"
+        gradientangle="90"
+    ];
+    subgraph cluster_kubernetes {
+        label="GKE Cluster"
+        labelloc="b"
+    
+        subgraph cluster_gkeservice {
+            label="Service"
+            labelloc="b"
+    
+            sensemapService[label="sensemap-release\nport/30600"]
+            fileserverService[label="file-server\nport/30480"]
+            viaService[label="viaserver\nport/30100"]
+        }
+        
+        subgraph cluster_sensemap {
+            label="Sensemap Workload (Port/6000)"
+            labelloc="b"
+            
+            sensemapPods0
+            sensemapPods1
+        }
+        
+        subgraph cluster_via {
+            label="via Workload (Port/19080)"
+            labelloc="b"
+            
+            viaPods0
+        }
+    
+        subgraph cluster_fileserver {
+            label="File Server Workload (Port/4000)"
+            labelloc="b"
+            
+            fileserverPods0
+        }
+    }
+
+    
+    node0 -> sensemapService,viaService,fileserverService
+    viaService -> viaPods0
+    sensemapService -> sensemapPods0,sensemapPods1
+    fileserverService -> fileserverPods0
+}
+```
+![Inside Production Architecture](k8s-production.svg)
+
