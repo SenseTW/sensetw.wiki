@@ -76,7 +76,7 @@ digraph G {
    * 由 tag v.* Trigger
    * Cloudbuild.yaml 位於 gcloud/cloudbuild.release.yaml
 
-## Cloud Build 部署流程
+## 附註：Cloud Build 部署流程
 ```graphviz
 digraph G {
   "Docker Build SenseTW" -> "Commit SenseTW Docker"
