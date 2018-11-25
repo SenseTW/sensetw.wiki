@@ -141,3 +141,39 @@ digraph G {
 ```
 ![Inside Production Architecture](k8s-production.svg)
 
+## 附註：SenseMap 內部架構
+```graphviz
+digraph G {
+    graph [
+        rankdir = "LR"
+        gradientangle = 270
+    ];
+    
+    nginx[
+        label="<f0>nginx\nport/6000 | <f1>sensemap-release-\nweb-config | <f2>front-static"
+        shape = "record"
+        gradientangle="90"
+    ]
+    sensemap[
+        label="<f0>SenseMap\nport/8000 | <f1>sensemap-release-env | <f2>front-static"
+        shape = "record"
+        gradientangle="90"
+    ]
+    smo[
+        label="<f0>SMO\nport/8080 | <f1>sensemap-smo-\nrelease-env"
+        shape = "record"
+        gradientangle="90"
+    ]
+    
+    outside -> nginx:f0
+    
+    nginx:f0 -> sensemap:f0
+    nginx:f0 -> smo:f0
+    nginx:f2 -> sensemap:f2[
+        style=dashed
+        dir=both
+        label="shared volumn"
+    ]
+}
+```
+![Inside SenseMap Pod](sensemap-pod-production.svg)
