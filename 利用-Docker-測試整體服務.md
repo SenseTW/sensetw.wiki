@@ -1,5 +1,5 @@
 ## 前情提要
-我們可以在 Docker 測試 sense 的整體服務，以供開發者可以輕鬆地在本機架設所有環境。所有的部屬資料採用 Docker Composer 實作，並分離 Environment Variable，以供開發者可以輕鬆的架設整體環境。我們的環境包含著以下服務
+我們可以在 Docker 測試 sense 的整體服務，以供開發者可以輕鬆地在本機架設所有環境。所有的部屬資料採用 Docker Composer 實作，並分離 Environment Variable。我們的環境包含著以下服務
 * Database (PostgreSQL)
 * Web Server (nginx)
   * 提供兩個 port 分別連接到 Backend Server 及 Frontend 靜態檔案
