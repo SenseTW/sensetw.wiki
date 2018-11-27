@@ -45,10 +45,13 @@ https://goo.gl/images/HIr8jk
 
   - annotation
   - Card 欄位規劃說明
+  - Box
+  - Edge
   - inbox
   - map
   - inspector
   - Member 與權限設定
+  - Full history?
 
 - 功能流程圖
   就是說明這些工具之間交互的流程圖跟說明（跟MVP動線圖87%像啦，就是拿那個圖去小改或是不改((？？）
