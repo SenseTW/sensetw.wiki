@@ -1,4 +1,11 @@
-[TOC]
+2018 年 5 月時，針對 sense.tw 類似產品收集清單並做初步市場分析。
+
+本篇依照資訊重要程度排列，而非研究順序。
+
+1. sense.tw 的 value proposition 
+2. Market position 跟主要三個競品比較
+3. Competitors: 列出各種面向有被使用者在完成 value proposition 價值中使用過的競品和功能相似的產品
+4. Readings 為市場分析參考資料
 
 # Value proposition
 For 分析師、主持人、（科技社群內部討論）
@@ -15,6 +22,14 @@ For 分析師、主持人、（科技社群內部討論）
 
 # Market position
 
+## Job Story
+## User Segments
+
+## 
+(差表格)
+[Realtimeboard](https://docs.google.com/document/d/1R2CuFeXZw_FQcBATi1s0XEkQHqLEP1L8h9G73_xxtjo/edit)
+[Milanote](https://docs.google.com/document/d/149uJen7JXJwaxSPBiTYX5Lwnc1aXPCXIW76w3n4j-PU/edit)
+[Coggle](https://docs.google.com/document/d/1-OdEunSQcSZfOShl8rrXVBbV6M1O12D3LR-Oc6GeZXs/edit)
 
 # Competitors
 ## Direct competitor
@@ -27,6 +42,19 @@ For 分析師、主持人、（科技社群內部討論）
 2. 心智圖
   - [Coggle](https://coggle.it/)
   - x-mind
+可以參考以每個 node 為中心去聯繫各個 idea 的方法。覺得 global map 可以參考。
+https://www.thebrain.com/
+
+meismaster
+
+中國的心智圖與列表清單互相轉換的線上工具：
+https://mubu.com/
+極簡構思工具！ MindMap Tab 清單與心智圖同步想像
+
+某種跟 milanote 很像的巢狀 trello flowchart，一個月 $9
+https://www.plectica.com/
+
+
 3. 筆記軟體
   - evernote 
   - 視覺化筆記 [Milanote](https://www.milanote.com/
