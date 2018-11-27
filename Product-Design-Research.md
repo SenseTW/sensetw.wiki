@@ -1,9 +1,10 @@
 # Methods
-Interviews
-Persona
-Journey Map
-Job story
-Usability Testing
+## Interviews
+## Persona
+## Journey Map
+## Job story and scenario
+## Market analysis
+## Usability Testing
 
 # Resources
 
