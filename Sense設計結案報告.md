@@ -28,6 +28,9 @@ https://goo.gl/images/HIr8jk
 
 拿樓上person的角色，跑一次他要做陳議的流程，標示出他在這個過程遇到哪些困難，還有sense tool aims 哪些痛點去解決。
 
+- 列出問題點，如何改善
+- 競品使用上的問題，不符合需求的地方
+
 
 
 ### Sense.tw的資訊架構與功能操作規劃說明
@@ -55,6 +58,17 @@ https://goo.gl/images/HIr8jk
   只羅列大架構跟內容但是細項不互聯的架構圖
 
   ![img](https://i.stack.imgur.com/2EK5S.jpg)
+
+### 產品未來展望？(是覺得很沒必要啦)
+
+目前概況
+
+易用性測試
+
+期許feature
+
+期望效益
+
 
 
 
