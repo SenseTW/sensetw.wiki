@@ -22,7 +22,7 @@ https://goo.gl/images/HIr8jk
 
 
 
-### Journey map 
+### Journey map  （或是用 user story mapping來做也行）
 
 **(這裡重點是要點出需求與動機，並指出sense能帶來改變的痛點)**
 
@@ -31,7 +31,7 @@ https://goo.gl/images/HIr8jk
 - 列出問題點，如何改善
 - 競品使用上的問題，不符合需求的地方
 
-
+-Functional Walking Skeleton(用 user story mapping)
 
 ### Sense.tw的資訊架構與功能操作規劃說明
 
