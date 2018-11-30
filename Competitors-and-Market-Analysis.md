@@ -9,7 +9,7 @@
 4. Readings 為市場分析參考資料
 
 # Value proposition
-For 分析師、主持人、（科技社群內部討論）
+For 分析師、主持人、科技社群內部討論
 
 價值：
 - collaborative brainstorming
@@ -23,12 +23,24 @@ For 分析師、主持人、（科技社群內部討論）
 
 # Market position
 
-sense.tw is compared with 3 main competitors
-- [Realtimeboard](https://docs.google.com/document/d/1R2CuFeXZw_FQcBATi1s0XEkQHqLEP1L8h9G73_xxtjo/edit): online sticker notes and whiteboard
-- [Milanote](https://docs.google.com/document/d/149uJen7JXJwaxSPBiTYX5Lwnc1aXPCXIW76w3n4j-PU/edit): visualized notes
-- [Coggle](https://docs.google.com/document/d/1-OdEunSQcSZfOShl8rrXVBbV6M1O12D3LR-Oc6GeZXs/edit): open source mind map
+sense.tw is compared with 3 main competitors:
+- [Realtimeboard](https://realtimeboard.com/)
+[Doc](https://docs.google.com/document/d/1R2CuFeXZw_FQcBATi1s0XEkQHqLEP1L8h9G73_xxtjo/edit): online sticker notes and whiteboard
+- [Milanote](https://www.milanote.com/) [Doc](https://docs.google.com/document/d/149uJen7JXJwaxSPBiTYX5Lwnc1aXPCXIW76w3n4j-PU/edit): visualized notes
+- [Coggle](https://coggle.it/)[Doc](https://docs.google.com/document/d/1-OdEunSQcSZfOShl8rrXVBbV6M1O12D3LR-Oc6GeZXs/edit): open source mind map
 
 ![](https://imgur.com/a/1iV9Mbm)
+
+Each competitor product is examined by:
+- Self Description
+- Target Audiences and Users
+- Marketing Channels
+- Job Story and User Scenarios
+- Strength and weakness from online comments
+- Pricing
+- Market size
+- Features
+
 
 ## Job Story
 
