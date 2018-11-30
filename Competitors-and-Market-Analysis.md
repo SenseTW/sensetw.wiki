@@ -4,6 +4,7 @@
 
 1. sense.tw 的 value proposition 
 2. Market position 跟主要三個競品比較
+3. 挑選競品時所定義的 job story 與 scenario
 3. Competitors: 列出各種面向有被使用者在完成 value proposition 價值中使用過的競品和功能相似的產品
 4. Readings 為市場分析參考資料
 
@@ -22,18 +23,57 @@ For 分析師、主持人、（科技社群內部討論）
 
 # Market position
 
-https://imgur.com/a/1iV9Mbm
+sense.tw is compared with 3 main competitors
+- [Realtimeboard](https://docs.google.com/document/d/1R2CuFeXZw_FQcBATi1s0XEkQHqLEP1L8h9G73_xxtjo/edit): online sticker notes and whiteboard
+- [Milanote](https://docs.google.com/document/d/149uJen7JXJwaxSPBiTYX5Lwnc1aXPCXIW76w3n4j-PU/edit): visualized notes
+- [Coggle](https://docs.google.com/document/d/1-OdEunSQcSZfOShl8rrXVBbV6M1O12D3LR-Oc6GeZXs/edit): open source mind map
+
+![](https://imgur.com/a/1iV9Mbm)
 
 ## Job Story
 
-Jobs to be Done
-## User Segments
+To identify the key competitors, job stories were constructed first to identify which jobs are critical to users in different scenarios.
 
-## 
-(差表格)
-[Realtimeboard](https://docs.google.com/document/d/1R2CuFeXZw_FQcBATi1s0XEkQHqLEP1L8h9G73_xxtjo/edit)
-[Milanote](https://docs.google.com/document/d/149uJen7JXJwaxSPBiTYX5Lwnc1aXPCXIW76w3n4j-PU/edit)
-[Coggle](https://docs.google.com/document/d/1-OdEunSQcSZfOShl8rrXVBbV6M1O12D3LR-Oc6GeZXs/edit)
+Main job stories from user interviews:
+- Brainstorm ideas and solutions in a visual way with online and offline participants
+- Extract insights from massive unstructured information
+- Manage the big picture without losing the details
+- Understand the big picture of the issue in one day (a short time)
+- Keep participants of the meeting on the same page
+- Share and collaborate with team in real time offline/online distributed
+- Conclude the discussion results and issue structure understandable to external readers
+
+https://docs.google.com/document/d/1fjRwTNVgtYdDKW_A3GPhPjeCRlsPL4UJPbzZDwiowZU/edit#
+
+## User Segments based on scenarios
+整理 Job story 時發現在不同情境（Scenario）下， job story 的重要性會不同，故分成四種情境。也覺得比 persona 精準，因為同一個人會在不同情境下要完成的 job 不同。
+
+### Scenario A: 目標是要收集素材、收集意見，找出 insights。
+- 大量散亂資料 -> organized
+- 協作加資料、給 feedback
+- 花費大量時間整理
+- 加速收集到發現有意義東西的時間
+- 或是提供方便直覺的分析方法
+
+### Scenario  B: 目標是要產出內部參考資料，例如談參、Database、Index、簡報。
+- 清楚的議題架構，已經有 insight 了
+- 因比較熟悉議題，不需要對讀者花大篇幅解釋脈絡
+- 閱讀時間比較長，細節可以比較多
+- 可以切換分析架構、回去閱讀原始文獻
+- 可以盡量塞很多東西，是資料庫的概念。
+
+### Scenario C:  目標是要在即時的線上/線下討論聚焦，釐清問題層次。
+- 清楚的議題架構：視訊會議 or 現場投影幕，要讓所有人看到大架構，都攤開來。
+- 沒時間看細節，只要看大方向與主要的 concepts
+- 即時 mapping 現場意見、標注重點
+
+### Scenario D: 目標是要產出一個具體給外面看的東西，例如文章、網站、懶人包、簡報。
+- 清楚的議題架構
+- 有原始文獻可以查詢
+- 有地方放文字、圖像
+- 資訊被精簡過了，不重要的就會刪掉
+
+//但其實後來的目標變成 scenario D 了：非同步線上協作
 
 # Competitors
 ## Direct competitor
