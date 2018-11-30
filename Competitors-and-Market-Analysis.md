@@ -22,7 +22,11 @@ For 分析師、主持人、（科技社群內部討論）
 
 # Market position
 
+https://imgur.com/a/1iV9Mbm
+
 ## Job Story
+
+Jobs to be Done
 ## User Segments
 
 ## 
@@ -37,67 +41,55 @@ For 分析師、主持人、（科技社群內部討論）
 - Retrospective and design meeting tools
 - Virtual design spaces & visual management tools
 
-1. 白板、便利貼類：
+### 1. 白板、便利貼類：
   - [Realtimeboard](https://realtimeboard.com/)
-2. 心智圖
+### 2. 心智圖
   - [Coggle](https://coggle.it/)
   - x-mind
-可以參考以每個 node 為中心去聯繫各個 idea 的方法。覺得 global map 可以參考。
-https://www.thebrain.com/
-
-meismaster
-
-中國的心智圖與列表清單互相轉換的線上工具：
-https://mubu.com/
-極簡構思工具！ MindMap Tab 清單與心智圖同步想像
-
-某種跟 milanote 很像的巢狀 trello flowchart，一個月 $9
-https://www.plectica.com/
-
-
-3. 筆記軟體
+  - mindmeister
+### 3. 筆記、Collection
   - evernote 
-  - 視覺化筆記 [Milanote](https://www.milanote.com/
-)
+  - 視覺化筆記 [Milanote](https://www.milanote.com/)
+  - [Raindrop.io](https://itunes.apple.com/us/app/raindrop-io/id1021913807?mt=8)
+  - [Notion](https://itunes.apple.com/us/app/notion-notes-tasks-wikis/id1232780281?mt=8)
+  - https://www.diigo.com
+### 4. 以上變形混搭
+  - [The Brain](https://www.thebrain.com/)：可以參考以每個 node 為中心去聯繫各個 idea 的方法。覺得 global map 可以參考。
+  - 中國的心智圖與列表清單互相轉換的線上工具：https://mubu.com/
+  - 極簡構思工具！ MindMap Tab 清單與心智圖同步想像
+  - 某種跟 milanote 很像的巢狀 trello flowchart，一個月 $9
+https://www.plectica.com/
   - [sensemap](https://vimeo.com/161322047): history map and knowledge map，有兩種 map，而且有 annotation，並且把相關資訊裝在一個節點裡變成列表。
-筆記/collection類：
-
-Evernote
-Pocket
-Raindrop.io: https://itunes.apple.com/us/app/raindrop-io/id1021913807?mt=8
-Notion : https://itunes.apple.com/us/app/notion-notes-tasks-wikis/id1232780281?mt=8
-https://www.diigo.com
 
 ## Indirect:
 - Collaborative document editors
 - Dedicated group brainstorming & decision support software
 
-4. 共筆文件類：Google Doc、Dropbox Paper、 HackMD
-5. 試算表類：Google Spreadsheet
-6. Decision making: Loomio, pol.is
-7. web annotation: 
-書目管理軟體，可以做 annotation https://www.zotero.org/
-8. reference manager: https://www.zotero.org/
-Hackfoldr
-https://www.diigo.com
+### 4. 共筆文件類：Google Doc、Dropbox Paper、 HackMD
+### 5. 試算表類：Google Spreadsheet
+### 6. Decision making: 
+  - Loomio
+  - pol.is
+### 7. web annotation: 
+  - 書目管理軟體，可以做 annotation https://www.zotero.org/
+8. reference manager: 
+  - https://www.zotero.org/
+  - [Hackfoldr](https://www.diigo.com)
 9. 簡報類
 10. 專案管理類
   - https://asana.com/
   - productboard
   - Trello
 11. 質化分析軟體
-
-http://www.qsrinternational.com/nvivo/nvivo-products
-https://www.maxqda.com/lang/zh/hant?gclid=CjwKCAjwlIvXBRBjEiwATWAQIiZM1vO1r4QjRZkvIbYNGzepGTdqNT2etqTQLW3VeYuAlsgzZi4ceBoC07oQAvD_BwE&gclid=CjwKCAjwlIvXBRBjEiwATWAQIiZM1vO1r4QjRZkvIbYNGzepGTdqNT2etqTQLW3VeYuAlsgzZi4ceBoC07oQAvD_BwE
-
-Storytelling 類：
-- storify
-- FOLD: https://fold.cm/read/FOLD/what-is-fold-TiyWEK6C
-- POLITICO 直接讓 annotation 變成新聞報導： 
- - https://www.politico.com/interactives/2018/02/01/what-is-in-the-nunes-memo-fbi-released-analysis/
- - https://politico.gitbooks.io/politico-newsroom-developer-guide/content/infrastructure.html
-
-Open policy making:
+  - http://www.qsrinternational.com/nvivo/nvivo-products
+  - https://www.maxqda.com/lang/zh/hant?gclid=CjwKCAjwlIvXBRBjEiwATWAQIiZM1vO1r4QjRZkvIbYNGzepGTdqNT2etqTQLW3VeYuAlsgzZi4ceBoC07oQAvD_BwE&gclid=CjwKCAjwlIvXBRBjEiwATWAQIiZM1vO1r4QjRZkvIbYNGzepGTdqNT2etqTQLW3VeYuAlsgzZi4ceBoC07oQAvD_BwE
+12. Storytelling 類：
+  - storify
+  - FOLD: https://fold.cm/read/FOLD/what-is-fold-TiyWEK6C
+  - POLITICO 直接讓 annotation 變成新聞報導： 
+  - https://www.politico.com/interactives/2018/02/01/what-is-in-the-nunes-memo-fbi-released-analysis/
+  - https://politico.gitbooks.io/politico-newsroom-developer-guide/content/infrastructure.html
+13. Open policy making:
 
 直接在政策文件上 comment，然後可以追蹤後續發展
 https://mymadison.io/
@@ -114,3 +106,10 @@ https://dem.tools/
 
 
 # Readings
+- [How to Conduct a Competitive Analysis for Your Online Business](https://www.bigcommerce.com/blog/how-perform-competitive-analysis/#undefined)
+- [28 Tools for Online Brainstorming and Decision Making in Meetings (with Top Picks for 2018)](Sep 25, 2015 by Elise Keith in meeting technology 
+https://blog.lucidmeetings.com/blog/25-tools-for-online-brainstorming-and-decision-making-in-meetings#retros%EF%BC%89
+- JOBS TO BE DONE: Theory to Practice By Anthony W. Ulwick
+https://jobs-to-be-done-book.com/
+- Jobs-to-Be-Done in Your UX Toolbox
+https://24ways.org/2017/jobs-to-be-done-in-your-ux-toolbox/
