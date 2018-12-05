@@ -56,7 +56,7 @@ export const reducer = (state: BoxData = emptyBoxData, action: Action = emptyAct
 };
 ```
 
-`BoxData` is our type, and `boxData` is the constructor. Actions like `updateBoxType` created for you are like messages and the `reducer` function dispatches those messages and gives you a new data. 
+`BoxData` is our type, and `boxData` is the constructor. Actions like what `updateBoxType` created for you are like messages and the `reducer` function dispatches those messages then gives the new data back to you. 
 
 ## Application Types
 
