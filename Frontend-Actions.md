@@ -50,3 +50,28 @@ Then the type of thunk action creators is:
 ```
 type ThunkActionCreator<T> = (...args: any[]) => ThunkAction<T>;
 ```
+
+## How to compose actions
+
+A thunk action dispatch many thunk actions or plain actions. It makes the thunk action a effective action stream for Redux architecture. With the power of `async/await`, you can compose actions by hand or create some helper functions for them.
+
+```typescript
+export const submitNewPassword =
+  () =>
+  async (dispatch: Dispatch, getState: GetState) => {
+    const state = getState();
+    const { session: { user }, settings } = state;
+    const oldPassword = getOldPassword(settings);
+    const newPassword = getNewPassword(settings);
+
+    const r0 = await U.verifyPassword(user, oldPassword);
+    if (!r0) {
+      return dispatch(updatePasswordStatus(PasswordStatus.OLD_PASSWORD_WRONG));
+    }
+    const r1 = await U.updatePassword(user, newPassword);
+    if (!r1) {
+      return dispatch(updatePasswordStatus(PasswordStatus.NEW_PASSWORD_INVALID));
+    }
+    return dispatch(updatePasswordStatus(PasswordStatus.SUCCESS));
+  };
+```
