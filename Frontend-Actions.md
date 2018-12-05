@@ -24,6 +24,14 @@ const setBaseLevel =
 
 The `setBaseLevel` function is a plain action creator (or a plain action data constructor if you treat an action a type) and it returns a plain action.
 
+### `emptyAction`
+
+W.I.P.
+
+### `ActionUnion` Type
+
+W.I.P.
+
 ## Thunk Action
 
 Thunk actions are async functions with the ability to access current application states and dispatch other actions. A typical thunk action may look like this:
