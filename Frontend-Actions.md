@@ -75,3 +75,7 @@ export const submitNewPassword =
     return dispatch(updatePasswordStatus(PasswordStatus.SUCCESS));
   };
 ```
+
+## `mapDispatch`
+
+The `mapDispatch` function in `types/map-dispatch.ts` is a tool to apply the Redux dispatch function to many actions. It's not well typed and we need help to type it properly. We use it in almost any connected UI component.
