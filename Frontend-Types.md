@@ -1,0 +1,63 @@
+Frontend types are located in `src/types/`. There are basic types and application types.
+
+## Basic Types
+
+Basic types are in `src/types/sense/`. A basic type describes a small data in the frontend application. It's like a class in object-oriented programming paradigm, but break into a state, some [[actions|Frontend Actions]], some helpers and a reducer to cooperate with the Redux architecture.
+
+A simplified basic type looks like this:
+
+```typescript
+export type BoxID = string;
+
+export enum BoxType {
+  NOTE = 'NOTE',
+  PROBLEM = 'PROBLEM',
+  SOLUTION = 'SOLUTION',
+  DEFINITION = 'DEFINITION',
+  INFO = 'INFO',
+}
+
+export interface BoxData extends HasID<BoxID> {
+  boxType: BoxType;
+}
+
+export const emptyBoxData: BoxData = {
+  id: '0',
+  boxType: BoxType.INFO,
+};
+
+const UPDATE_BOX_TYPE = 'UPDATE_BOX_TYPE';
+export const updateBoxType =
+  (boxType: BoxType) => ({
+    type: UPDATE_BOX_TYPE as typeof UPDATE_BOX_TYPE,
+    payload: { boxType }
+  });
+
+export const actions = {
+  updateBoxType,
+};
+
+export type Action = ActionUnion<typeof actions>;
+
+export const reducer = (state: BoxData = emptyBoxData, action: Action = emptyAction): BoxData => {
+  switch (action.type) {
+    case UPDATE_BOX_TYPE: {
+      const { boxType } = action.payload;
+
+      return {
+        ...state,
+        boxType,
+      };
+    }
+    default: {
+      return state;
+    }
+  }
+};
+```
+
+`BoxData` is our type, and `boxData` is the constructor. Actions like `updateBoxType` created for you are like messages and the `reducer` function dispatches those messages and gives you a new data. 
+
+## Application Types
+
+W.I.P.
