@@ -156,7 +156,9 @@ The `REACT_APP_SENSEMAP_API_ROOT` variable should point to the location of your 
 
 ### Entrypoints to frontend codebase
 
-You shold be familiar with [React][react], [Redux][redux] and [TypeScript][typescript] to work with the frontend repo. The recommended editor is [Visual Studio Code][code]. You can also use your favorite editor and leave type checking to `tsc`.
+You should be familiar with [React][react], [Redux][redux] and [TypeScript][typescript] to work with the frontend repo. The recommended editor is [Visual Studio Code][code]. You can also use your favorite editor and leave type checking to `tsc`.
+
+The current [TypeScript][typescript] version is `2.8`. And we [plan to migrate to the latest version](https://github.com/SenseTW/sensetw/issues/384) in the future.
 
 [react]: https://reactjs.org/
 [redux]: https://redux.js.org/
