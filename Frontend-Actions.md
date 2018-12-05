@@ -78,6 +78,6 @@ export const submitNewPassword =
 
 ## `mapDispatch`
 
-The `mapDispatch` function in `types/map-dispatch.ts` is a tool to apply the [Redux dispatch function](https://redux.js.org/glossary#dispatching-function) to many actions. It's not well typed and [we need help to type it properly](https://github.com/SenseTW/sensetw/issues/396). We use it in almost any connected UI component.
+The `mapDispatch` function in `src/types/map-dispatch.ts` is a tool to apply the [Redux dispatch function](https://redux.js.org/glossary#dispatching-function) to many actions. It's not well typed and [we need help to type it properly](https://github.com/SenseTW/sensetw/issues/396). We use it in almost any connected UI component.
 
 [redux]: https://redux.js.org/
