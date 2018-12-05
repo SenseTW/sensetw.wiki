@@ -1,5 +1,9 @@
 Frontend types are located in `src/types/`. There are basic types and application types.
 
+## Entry Point
+
+The entry point of types is `src/types/index.ts`. It re-exported common types for you.
+
 ## Basic Types
 
 Basic types are in `src/types/sense/`. A basic type describes a small data in the frontend application. It's like a class in object-oriented programming paradigm, but break into a state, some [[actions|Frontend Actions]], some helpers and a reducer to cooperate with the Redux architecture.
@@ -64,4 +68,20 @@ Application types are in `src/types/`. They are UI types and you should manipula
 
 ## Other Types
 
-W.I.P.
+### GraphQL API Types
+
+### hypothesis API Types
+
+### Library Types
+
+Library types like `src/types/react-google-tag-manager.d.ts` or `src/types/konva.ts` describes types which are missing from [Definitely Typed][definitely-typed]. So the IDE can use them to harden our application.
+
+[definitely-typed]: http://definitelytyped.org/
+
+### Graphic Types
+
+Graphic types are in `src/graphics/`. Beware it's out of `src/types/`. They are some common math structures for 2D graphics.
+
+### Utility Types
+
+Utility types are in `src/types/utils.ts`. We put constants and helper functions there.
