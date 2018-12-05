@@ -60,7 +60,7 @@ export const reducer = (state: BoxData = emptyBoxData, action: Action = emptyAct
 
 ## Application Types
 
-W.I.P.
+Application types are in `src/types/`. They are UI types and you should manipulate the frontend application by using their actions. Application type like `SenseMap`(located in `src/types/sense-map.ts`) exposes plain action constructors like `setMap`, `openInbox` and thunk action constructors like `toWholeMode`, `toNormalMode` for you.
 
 ## Other Types
 
