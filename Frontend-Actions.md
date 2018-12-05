@@ -26,11 +26,21 @@ The `setBaseLevel` function is a plain action creator (or a plain action data co
 
 ### `emptyAction`
 
-W.I.P.
+`emptyAction` is an action with a null type. It's the fallback action of many reducers, so those reducers won't have to check if the `type` field exists or not.
+
+```typescript
+export const emptyAction = { type: null };
+```
 
 ### `ActionUnion` Type
 
-W.I.P.
+The `ActionUnion` type is a type level function to extract return types of a map object full of action creators. So we can just create our action types and action creator functions instead of type the action first.
+
+```typescript
+type FunctionType = (...args: any[]) => any;
+type ActionCreatorsMap = { [actionCreator: string]: FunctionType };
+export type ActionUnion<A extends ActionCreatorsMap> = typeof emptyAction | ReturnType<A[keyof A]>;
+```
 
 ## Thunk Action
 
