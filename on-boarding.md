@@ -156,6 +156,33 @@ The `REACT_APP_SENSEMAP_API_ROOT` variable should point to the location of your 
 
 ### Entrypoints to frontend codebase
 
+You shold be familiar with [React][react], [Redux][redux] and [TypeScript][typescript] to work with the frontend repo. The recommended editor is [Visual Studio Code][code]. You can also use your favorite editor and leave type checking to `tsc`.
+
+[react]: https://reactjs.org/
+[redux]: https://redux.js.org/
+[typescript]: http://typescriptlang.org/
+[code]: https://code.visualstudio.com/
+
+There are 11 major states here in `sensemap`:
+
+```typescript
+type State = {
+  session: Session,
+  account: Account,
+  senseMap: SenseMap,
+  senseObject: CachedStore,
+  selection: Selection,
+  editor: Editor,
+  input: Input,
+  viewport: Viewport,
+  stage: Stage,
+  settings: Settings,
+  importer: Importer,
+};
+```
+
+We send Redux actions to manipulate them. There are two kinds of actions: plain actions and thunk actions. Please check [[frontend types|Frontend Types]] and [[frontend actions|Frontend Actions]] for more information.
+
 ## Setup web clipper
 
 Development flow
