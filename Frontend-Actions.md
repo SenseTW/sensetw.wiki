@@ -1,4 +1,4 @@
-There are two kinds of Redux actions: plain actions and thunk actions.
+There are two kinds of [Redux][redux] actions: plain actions and thunk actions.
 
 ## Plain Action
 
@@ -47,13 +47,13 @@ type ThunkAction<T> = (dispatch: Dispatch, getState: GetState) => Promise<T>;
 
 Then the type of thunk action creators is:
 
-```
+```typescript
 type ThunkActionCreator<T> = (...args: any[]) => ThunkAction<T>;
 ```
 
 ## How to compose actions
 
-A thunk action dispatch many thunk actions or plain actions. It makes the thunk action a effective action stream for Redux architecture. With the power of `async/await`, you can compose actions by hand or create some helper functions for them.
+A thunk action dispatch many thunk actions or plain actions. It makes the thunk action a effective action stream for [Redux][redux] architecture. With the power of `async/await`, you can compose actions by hand or create some helper functions for them.
 
 ```typescript
 export const submitNewPassword =
@@ -79,3 +79,5 @@ export const submitNewPassword =
 ## `mapDispatch`
 
 The `mapDispatch` function in `types/map-dispatch.ts` is a tool to apply the Redux dispatch function to many actions. It's not well typed and [we need help to type it properly](https://github.com/SenseTW/sensetw/issues/396). We use it in almost any connected UI component.
+
+[redux]: https://redux.js.org/
