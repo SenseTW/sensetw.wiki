@@ -61,3 +61,7 @@ export const reducer = (state: BoxData = emptyBoxData, action: Action = emptyAct
 ## Application Types
 
 W.I.P.
+
+## Other Types
+
+W.I.P.
