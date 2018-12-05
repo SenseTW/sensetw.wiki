@@ -59,6 +59,10 @@ Then the type of thunk action creators is:
 type ThunkActionCreator<T> = (...args: any[]) => ThunkAction<T>;
 ```
 
+### Error Handling
+
+Thunk actions may handle errors if they have to use those errors to make decisions. You should handle other errors in your UI event handlers so you may not crash the whole application.
+
 ## How to compose actions
 
 A thunk action dispatch many thunk actions or plain actions. It makes the thunk action a effective action stream for [Redux][redux] architecture. With the power of `async/await`, you can compose actions by hand or create some helper functions for them.
