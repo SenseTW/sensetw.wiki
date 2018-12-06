@@ -160,7 +160,7 @@ You should be familiar with [React][react], [Redux][redux] and [TypeScript][type
 
 Our [TypeScript][typescript] version is 2.8. And we [plan to migrate to the latest version](https://github.com/SenseTW/sensetw/issues/384) in the future.
 
-The application is created by [`create-react-app`][create-react-app] before it has the official TypeScript support. Like always, the entry point is `src/index.ts` and the main UI component is `src/App`.
+The application is created by [`create-react-app`][create-react-app] before it has a built-in TypeScript support. Like always, the entry point is `src/index.ts` and the main UI component is `src/App`.
 
 [react]: https://reactjs.org/
 [redux]: https://redux.js.org/
