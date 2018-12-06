@@ -184,7 +184,9 @@ There are 11 major states here in `sensemap`:
 
 We send Redux actions to manipulate them. There are two kinds of actions: plain actions and thunk actions. Please check [[frontend types|Frontend Types]] and [[frontend actions|Frontend Actions]] before you fix any bug.
 
-If you want to create a new UI component, check the [[frontend UI components|Frontend UI Components]] page. We draw our map on a HTML canvas with the `react-konva` library. Check the [[Konva components|Frontend Konva Components]] page to understand how we did it and what's the current limitation. 
+If you want to create a new UI component, check the [[frontend UI components|Frontend UI Components]] page. We draw our map on a HTML canvas with the [`react-konva`][react-konva] library. Check the [[Konva components|Frontend Konva Components]] page to understand how we did it and what's the current limitation. 
+
+[react-konva]: https://github.com/konvajs/react-konva
 
 ## Setup web clipper
 
