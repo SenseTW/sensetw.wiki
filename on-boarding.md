@@ -158,12 +158,15 @@ The `REACT_APP_SENSEMAP_API_ROOT` variable should point to the location of your 
 
 You should be familiar with [React][react], [Redux][redux] and [TypeScript][typescript] to work with the frontend repo. The recommended editor is [Visual Studio Code][code]. You can also use your favorite editor and leave type checking to `tsc`.
 
-The current [TypeScript][typescript] version is `2.8`. And we [plan to migrate to the latest version](https://github.com/SenseTW/sensetw/issues/384) in the future.
+Our [TypeScript][typescript] version is 2.8. And we [plan to migrate to the latest version](https://github.com/SenseTW/sensetw/issues/384) in the future.
+
+The application is created by [`create-react-app`][create-react-app] before it has the official TypeScript support. Like always, the entry point is `src/index.ts` and the main UI component is `src/App`.
 
 [react]: https://reactjs.org/
 [redux]: https://redux.js.org/
 [typescript]: http://typescriptlang.org/
 [code]: https://code.visualstudio.com/
+[create-react-app]: https://github.com/facebook/create-react-app
 
 There are 11 major states here in `sensemap`:
 
@@ -179,7 +182,9 @@ There are 11 major states here in `sensemap`:
 * settings
 * importer
 
-We send Redux actions to manipulate them. There are two kinds of actions: plain actions and thunk actions. Please check [[frontend types|Frontend Types]] and [[frontend actions|Frontend Actions]] for more information.
+We send Redux actions to manipulate them. There are two kinds of actions: plain actions and thunk actions. Please check [[frontend types|Frontend Types]] and [[frontend actions|Frontend Actions]] before you fix any bug.
+
+If you want to create a new UI component, check the [[frontend UI components|Frontend UI Components]] page. We draw our map on a HTML canvas with the `react-konva` library. Check the [[Konva components|Frontend Konva Components]] page to understand how we did it and what's the current limitation. 
 
 ## Setup web clipper
 
