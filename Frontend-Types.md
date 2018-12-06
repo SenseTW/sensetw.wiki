@@ -68,9 +68,13 @@ Application types are in `src/types/`. They are UI types and you should manipula
 
 ## Other Types
 
-### GraphQL API Types
+### GraphQL Types
 
-### hypothesis API Types
+GraphQL types are located in `src/types/graphql`. They describe things that you get from GraphQL APIs and provide functions to transform them into basic types. They also wrap GraphQL APIs into async functions so we can use them in our thunk actions.
+
+### hypothes.is Types (deprecated)
+
+Hypothesis types are located in `src/types/hypothesis`. They describe web annotations and provide a function to transform them to cards. We used to use them to create cards. Now our backend will bind annotations to cards for us.
 
 ### Library Types
 
