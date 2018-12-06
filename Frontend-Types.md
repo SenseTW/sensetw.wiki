@@ -97,7 +97,7 @@ Application types are in `src/types/`. They are UI types and you should manipula
 
 * `redux.ts`
 * `action.ts` - See [[Frontend Actions]].
-* `map-dispatch.ts` - See [[Frontend Actions]].
+* `map-dispatch.ts` - See [[the `mapDispatch` section|Frontend Actions#mapdispatch]] in frontend actions page.
 * `routes.ts`
 
 ### GraphQL Types
