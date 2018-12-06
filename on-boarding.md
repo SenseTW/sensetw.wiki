@@ -167,21 +167,17 @@ The current [TypeScript][typescript] version is `2.8`. And we [plan to migrate t
 
 There are 11 major states here in `sensemap`:
 
-```typescript
-type State = {
-  session: Session,
-  account: Account,
-  senseMap: SenseMap,
-  senseObject: CachedStore,
-  selection: Selection,
-  editor: Editor,
-  input: Input,
-  viewport: Viewport,
-  stage: Stage,
-  settings: Settings,
-  importer: Importer,
-};
-```
+* session
+* account
+* senseMap
+* senseObject
+* selection
+* editor
+* input
+* viewport
+* stage
+* settings
+* importer
 
 We send Redux actions to manipulate them. There are two kinds of actions: plain actions and thunk actions. Please check [[frontend types|Frontend Types]] and [[frontend actions|Frontend Actions]] for more information.
 
