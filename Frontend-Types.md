@@ -66,7 +66,39 @@ export const reducer = (state: BoxData = emptyBoxData, action: Action = emptyAct
 
 Application types are in `src/types/`. They are UI types and you should manipulate the frontend application by using their actions. Application type like `SenseMap`(located in `src/types/sense-map.ts`) exposes plain action constructors like `setMap`, `openInbox` and thunk action constructors like `toWholeMode`, `toNormalMode` for you.
 
+### `session.ts`
+
+### `account.ts`
+
+### `sense-map.ts`
+
+### `sense-object.ts`
+
+* `storage.ts`
+* `cached-storage.ts`
+
+### `selection.ts`
+
+### `object-editor.ts`
+
+### `input.ts`
+
+### `viewport.ts`
+
+### `stage.ts`
+
+### `settings.ts`
+
+### `importer.ts`
+
 ## Other Types
+
+### Redux Types
+
+* `redux.ts`
+* `action.ts` - See [[Frontend Actions]].
+* `map-dispatch.ts` - See [[Frontend Actions]].
+* `routes.ts`
 
 ### GraphQL Types
 
@@ -78,6 +110,11 @@ Hypothesis types are located in `src/types/hypothesis`. They describe web annota
 
 ### Library Types
 
+* `konva.ts`
+* `react-google-tag-manager.d.ts`
+* `redux-react-session-dist.ts`
+* `semantic-ui-react-lib.ts`
+
 Library types like `src/types/react-google-tag-manager.d.ts` or `src/types/konva.ts` describes types which are missing from [Definitely Typed][definitely-typed]. So the IDE can use them to harden our application.
 
 [definitely-typed]: http://definitelytyped.org/
@@ -87,5 +124,8 @@ Library types like `src/types/react-google-tag-manager.d.ts` or `src/types/konva
 Graphic types are in `src/graphics/`. Beware it's out of `src/types/`. They are some common math structures for 2D graphics.
 
 ### Utility Types
+
+* `data-layer.ts`
+* `utils.ts`
 
 Utility types are in `src/types/utils.ts`. We put constants and helper functions there.
