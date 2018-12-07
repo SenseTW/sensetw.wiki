@@ -66,18 +66,48 @@ export const reducer = (state: BoxData = emptyBoxData, action: Action = emptyAct
 
 Application types are in `src/types/`. They are UI types and you should manipulate the frontend application by using their actions. Application type like `SenseMap`(located in `src/types/sense-map.ts`) exposes plain action constructors like `setMap`, `openInbox` and thunk action constructors like `toWholeMode`, `toNormalMode` for you.
 
+Application types call themselves `State`s in their own files. So we list them by filenames below.
+
 ### `session.ts`
 
-### `account.ts`
+The session state uses [`redux-react-session`][redux-react-session] to preserve login information.
+
+[redux-react-session]: https://github.com/bernabe9/redux-react-session
+
+### `account.ts` and `auth.ts`
+
+The account state stores the user profile.
+
+Account actions uses functions in `auth.ts` to get auth token and user profile, and save them to the session. They also manipulate the data layer object, so [Google tag manager][gtm] can record the login state.
+
+[gtm]: https://marketingplatform.google.com/about/tag-manager/
 
 ### `sense-map.ts`
 
+The sense map state describes the current map page status. You can modify a map, go into a box and switch the map display mode with it. It also holds the inbox state. But the inspector state is in another file.
+
 ### `sense-object.ts`
 
-* `storage.ts`
-* `cached-storage.ts`
+It's the most complex object in this application. It based on the cached storage type and the cached storage type manually extends the storage type.
+
+A storage(in `storage.ts`) is a structure to hold id-data maps of sense basic objects. It exposes actions to change them and functions to access them.
+
+A cached storage(in `cached-storage.ts`) is a structure to hold temporary objects before commit them to the backend service. It has almost the same actions and functions of the storage.
+
+The sense object state is a cached storage. But it also expose many thunk actions that compose cached storage actions into more useful application actions.
+
+If you want to manipulate a cached storage, `import * as CS from 'src/types/cached-storage';`. If you want to ask the application to fetch sense objects, use sense object actions.
 
 ### `selection.ts`
+
+The selection state records what you selected in the application. There are 4 types of selections:
+
+* `SelectionType.MAP_BOX` 
+* `SelectionType.MAP_CARD`
+* `SelectionType.MAP_EDGE`
+* `SelectionType.INBOX_CARD`
+
+They are separated in their own lists so we don't have to filter them every time the UI updated. Those selection types are used in the Inspector component to choose the right content to render.
 
 ### `object-editor.ts`
 
