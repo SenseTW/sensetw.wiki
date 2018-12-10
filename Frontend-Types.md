@@ -133,7 +133,7 @@ The stage state stores some mouse interaction states in it. So we can check if w
 
 The settings state saves UI states for changing password. Future setting states should be here too.
 
-### `importer.ts`
+### `importer.ts` (deprecated)
 
 The importer state stores things about fetching hypothesis annotations.
 
@@ -141,10 +141,12 @@ The importer state stores things about fetching hypothesis annotations.
 
 ### Redux Types
 
-* `redux.ts`
+* `redux.ts` - Exposes Redux related types for this application. Like `Dispatch` and `GetState` types.
 * `action.ts` - See [[Frontend Actions]].
 * `map-dispatch.ts` - See [[the mapDispatch section|Frontend Actions#mapdispatch]] in frontend actions page.
-* `routes.ts`
+* `routes.ts` - Exposes routes and route helpers powered by [`path-to-regexp`][path-to-regexp].
+
+[path-to-regexp]: https://github.com/pillarjs/path-to-regexp
 
 ### GraphQL Types
 
@@ -171,7 +173,5 @@ Graphic types are in `src/graphics/`. Beware it's out of `src/types/`. They are 
 
 ### Utility Types
 
-* `data-layer.ts`
-* `utils.ts`
-
-Utility types are in `src/types/utils.ts`. We put constants and helper functions there.
+* `data-layer.ts` - Exposes functions to manipulate the data layer object for Google Tag Manager.
+* `utils.ts` - Exposes constants and helper functions.
