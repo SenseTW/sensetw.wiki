@@ -173,5 +173,7 @@ Graphic types are in `src/graphics/`. Beware it's out of `src/types/`. They are 
 
 ### Utility Types
 
-* `data-layer.ts` - Exposes functions to manipulate the data layer object for Google Tag Manager.
+* `data-layer.ts` - Exposes functions to manipulate the data layer object for [Google Tag Manager][GTM].
 * `utils.ts` - Exposes constants and helper functions.
+
+[GTM]: https://tagmanager.google.com
