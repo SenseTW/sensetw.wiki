@@ -111,15 +111,31 @@ They are separated in their own lists so we don't have to filter them every time
 
 ### `object-editor.ts`
 
+The object editor is an old name of the map object inspector. It used to save the current map focus. But now the selection state handles that. It should be merged into the sense map state in the future.
+
 ### `input.ts`
+
+The input state saves current keyboard state so we can check if the map is in the multi-selection mode.
 
 ### `viewport.ts`
 
+The viewport state stores the current window size, the position of the viewport and the scale level. It's a mistake to not store the viewport dimension and use them to project it to the display area. The `baseLevel` is adjusted according to the viewport width. The real zoom level is `baseLevel * level`.
+
+`prevViewport` is a link to the previous viewport. It's a lazy solution to save a viewport and restore it later. Every maps and boxes should have their own viewports in the future.
+
+Related issues: [#237](https://github.com/SenseTW/sensetw/issues/237), [#299](https://github.com/SenseTW/sensetw/issues/237).
+
 ### `stage.ts`
+
+The stage state stores some mouse interaction states in it. So we can check if we are dragging a map or not. It may be able to put into a component and notify the application by events later.
 
 ### `settings.ts`
 
+The settings state saves UI states for changing password. Future setting states should be here too.
+
 ### `importer.ts`
+
+The importer state stores things about fetching hypothesis annotations.
 
 ## Other Types
 
