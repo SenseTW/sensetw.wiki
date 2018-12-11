@@ -45,6 +45,8 @@ The whole picture mode(like a mini-map) used to be a separated map in `src/compo
 
 The `Box` component draws a sense box on the map.
 
+![two map boxes](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/map-box.png?raw=true)
+
 The simplified component looks like this:
 
 ```typescript
@@ -68,15 +70,27 @@ You can see how `Selectable` component wraps everything. The `Layout` component 
 
 ### Card
 
+![a map card](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/map-card.png?raw=true)
+
 ### WholeMap Box
+
+![a wholemap box](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/wholemap-box.png?raw=true)
 
 ### WholeMap Card
 
+![a wholemap card](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/wholemap-card.png?raw=true)
+
 ### WholeMap CardList (the card hovering popup)
+
+![a wholemap cardlist](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/wholemap-cardlist.png?raw=true)
 
 ### Edge
 
+![an edge](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/edge.png?raw=true)
+
 ### EdgeDescription (the edge hovering popup)
+
+![an edge descrption](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/edge-description.png?raw=true)
 
 ### Creator
 
