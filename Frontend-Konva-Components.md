@@ -9,7 +9,11 @@ So we created some components to help us handle those issues. We put them in `sr
 
 ## Layout Components
 
-The `Layout` component is in `src/component/Layout`. It draws child components with a `onResize` event and emits its own dimension after everything has been rendered. It draws children recursively to simplify its state, but it's also ok to use a loop to do the same thing if anyone want to refactor it.
+The `Layout` component is in `src/component/Layout`. It draws child components with a `onResize` event and emits its own dimension after everything has been rendered.
+
+You can specify the flow direction with `row` or `column` and set the children gap with a `margin` attribute. Until someone implements a CSS-like box model.
+
+It draws children recursively to simplify its state, but it's also ok to use a loop to do the same thing if anyone want to refactor it.
 
 ### `Text`
 
@@ -18,6 +22,8 @@ By using [refs][react-refs], `Text` exposes Konva Text node width and height wit
 [react-refs]: https://reactjs.org/docs/refs-and-the-dom.html
 
 ### `Nothing`
+
+`Layout` children should handle the `onResize` event. So if you want to render nothing, you can't just pass a `null` to it. A `Nothing` component renders nothing and emits the zero width and zero height.
 
 ### `TextList`
 
