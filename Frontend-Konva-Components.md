@@ -43,6 +43,29 @@ The whole picture mode(like a mini-map) used to be a separated map in `src/compo
 
 ### Box
 
+The `Box` component draws a sense box on the map.
+
+The simplified component looks like this:
+
+```typescript
+<Selectable>
+  <Group>
+    <Header />
+    { isDirty && <Circle /> }
+    <Layout>
+      {
+        this.state.listDisplay === ListDisplay.COLLAPSED
+          ? <Nothing />
+          : <Layout>{ cards.map(card => <Card />) }</Layout>
+      }
+      <Toggle />
+    </Layout>
+  </Group>
+</Selectable>
+```
+
+You can see how `Selectable` component wraps everything. The `Layout` component can be nested, because it also emits an `onResize` event.
+
 ### Card
 
 ### WholeMap Box
