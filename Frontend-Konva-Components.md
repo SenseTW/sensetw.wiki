@@ -25,7 +25,9 @@ By using [refs][react-refs], `Text` exposes Konva Text node width and height wit
 
 `Layout` children should handle the `onResize` event. So if you want to render nothing, you can't just pass a `null` to it. A `Nothing` component renders nothing and emits the zero width and zero height.
 
-### `TextList`
+### `TextList` (deprecated)
+
+The `TextList` component has the same behavior like the `Layout` component. It has been implemented before the `Layout` component and it should be reimplement with the `Layout` component.
 
 ### `Selectable`
 
