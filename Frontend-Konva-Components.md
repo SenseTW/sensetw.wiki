@@ -31,7 +31,11 @@ The `TextList` component has the same behavior like the `Layout` component. It h
 
 ### `Selectable`
 
+The `Selectable` component intercepts mouse events(`onMouseDown`, `onMouseUp`, `onMouseMove`, `onTap`) and emits two new events: `onSelect` and `onDeselect`. And it's necessary to pass the current select state to it. So other Konva components can be free from having their own selection states.
+
 ### `Caret`
+
+The `Caret` component is just a reusable triangle component for many other components.
 
 ## Map Components
 
