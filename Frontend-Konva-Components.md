@@ -49,7 +49,7 @@ The `Box` component draws a sense box on the map.
 
 The simplified component looks like this:
 
-```typescript
+```tsx
 <Selectable>
   <Group>
     <Header />
@@ -101,26 +101,40 @@ It's also wrapped in a `Selectable` component and managed by a `Layout` componen
 
 ### WholeMap Box
 
+A whole-map box is a lightweight box showed in the whole picture mode.
+
 ![a wholemap box](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/wholemap-box.png?raw=true)
 
 ### WholeMap Card
+
+A whole-map card is a lightweight card showed in the whole picture mode.
 
 ![a wholemap card](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/wholemap-card.png?raw=true)
 
 ### WholeMap CardList (the card hovering popup)
 
+A whole-map card list popped up when you hover to a whole-map object.
+
 ![a wholemap cardlist](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/wholemap-cardlist.png?raw=true)
 
 ### Edge
+
+An edge component draws a sense edge with its direction and content on the map.
 
 ![an edge](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/edge.png?raw=true)
 
 ### EdgeDescription (the edge hovering popup)
 
+An edge description popped up when you hover to an edge with content.
+
 ![an edge descrption](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/edge-description.png?raw=true)
 
-### Creator
+### Other Components
 
-### Tag
+There are some other components shared by boxes and cards.
 
-### TagList
+#### Creator
+
+#### Tag
+
+#### TagList
