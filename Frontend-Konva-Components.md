@@ -68,9 +68,36 @@ The simplified component looks like this:
 
 You can see how `Selectable` component wraps everything. The `Layout` component can be nested, because it also emits an `onResize` event.
 
+It has three child compnonets:
+
+* `Header` shows box title, summary and tags.
+* `Card` shows a card inside a box.
+* `Toggle` draws a handler to expand box cards.
+
 ### Card
 
+A `Card` component draws a sense card on the map.
+
 ![a map card](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/map-card.png?raw=true)
+
+The simplified structure looks like this:
+
+```tsx
+<Selectable>
+  <Group>
+    <Rect />
+    { isDirty && <Circle /> }
+    <Layout>
+      <Creator />
+      <Text text={summary} />
+      <Text text={description} />
+      <TagList />
+    </Layout>
+  </Group>
+</Selectable>
+```
+
+It's also wrapped in a `Selectable` component and managed by a `Layout` component.
 
 ### WholeMap Box
 
