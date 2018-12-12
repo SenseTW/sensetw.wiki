@@ -133,8 +133,5 @@ An edge description popped up when you hover to an edge with content.
 
 There are some other components shared by boxes and cards.
 
-#### Creator
-
-#### Tag
-
-#### TagList
+* The `Creator` component shows the object creator and its creating time.
+* The `Tag` component draws a tag and the `TagList` component manage their position like the `Layout` component, but with a different behavior. The `TagList` component will receive a `width` as bound and hide any overflowed tags.
