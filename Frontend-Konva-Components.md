@@ -127,11 +127,11 @@ An edge component draws a sense edge with its direction and content on the map.
 
 An edge description popped up when you hover to an edge with content.
 
-![an edge descrption](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/edge-description.png?raw=true)
+![an edge description](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/edge-description.png?raw=true)
 
 ### Other Components
 
 There are some other components shared by boxes and cards.
 
-* The `Creator` component shows the object creator and its creating time.
-* The `Tag` component draws a tag and the `TagList` component manage their position like the `Layout` component, but with a different behavior. The `TagList` component will receive a `width` as bound and hide any overflowed tags.
+* The `Creator` component shows the object creator and creating time.
+* The `Tag` component draws a tag and the `TagList` component manages their position like the `Layout` component, but with a different behavior - it receives a `width` as a bound and hides any overflowed tags.
