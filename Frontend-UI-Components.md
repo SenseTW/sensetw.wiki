@@ -71,7 +71,11 @@ Container components are located at `src/containers`. It used to keep UI compone
 
 There are some other components which are hard to categorize:
 
-* `GoogleTagManager` mounts the Google Tag Manager script.
-* `ResizeDetector` connects the resize handler with our store.
+* `GoogleTagManager` mounts the [Google Tag Manager][GTM] script.
+* `ResizeDetector` connects the [resize handler][react-resize-detector] with our store.
 * `SVGIcon` holds many custom SVG icons for the map toolbar.
-* `Viewport` passes the current viewport to a map.
+* `Viewport` passes the current viewport to a map. There are used to be two maps and we can choose the right one in [the function children][function-as-children] of the `Viewport`.
+
+[function-as-children]: https://reactpatterns.com/#function-as-children
+[GTM]: https://tagmanager.google.com
+[react-resize-detector]: https://github.com/maslianok/react-resize-detector
