@@ -4,7 +4,7 @@ UI components are located in `src/components`. Application layout and routes are
 
 ![the desktop header](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/desktop-header.png?raw=true)
 
-![the mobile header](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/mobile-header.png?raw=true =414x)
+<img src="https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/mobile-header.png?raw=true" alt="the mobile header" width="414" />
 
 There are two headers. The desktop header and the mobile header. They uses a `Breadcrumb` component with their own custom styles.
 
