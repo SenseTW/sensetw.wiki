@@ -2,13 +2,13 @@ UI components are located in `src/components`. Application layout and routes are
 
 ## Header
 
-![the desktop header](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/desktop-header.png?raw=true)
-
-<img src="https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/mobile-header.png?raw=true" alt="the mobile header" width="414" />
-
 There are two headers. The desktop header and the mobile header. They uses a `Breadcrumb` component with their own custom styles.
 
+![the desktop header](https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/desktop-header.png?raw=true)
+
 The desktop header has a white submenu(`src/components/Header/DesktopHeader/Submenu`) to hold the breadcrumb and a dropdown list(`src/components/Header/DesktopHeader/AccountMenuItem`) to handle login and logout.
+
+<img src="https://github.com/SenseTW/sensetw/blob/master/sensemap/wiki/mobile-header.png?raw=true" alt="the mobile header" width="414" />
 
 The mobile header removes the main menu and replace it with the breadcrumb. And it also has its own dropdown list(`src/components/Header/MobileHeader/AccountMenuItem`).
 
