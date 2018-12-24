@@ -90,24 +90,15 @@ Customer Journey map
 
 小節參考資料：
 
-[The 5 Steps to Service Blueprinting]: https://www.nngroup.com/articles/5-steps-service-blueprinting/
+Andy Polaine, Lavrans Løvlie, Ben Reason, 2013,  Service Design, Rosenfeld Media 
 
-[Service Design]: 	"Andy Polaine, Lavrans Løvlie, Ben Reason"
+G. L. Shostack, “Designing Services That Deliver.”  Harvard Business Review, Vol. 62, No. 1, 1984, pp. 133-139.
 
+Mary Jo Bitner, Amy L. Ostrom, Felicia N. Morgan, 2008, Service Blueprinting: A Practical Technique for Service Innovation.California Management Review, Vol 50, Issue 3, 2008 
 
+Sarah Gibbons, 2018, "The 5 Steps to Service Blueprinting."  In Nielsen Norman Group,  https://www.nngroup.com/articles/5-steps-service-blueprinting/  (Date visited: December 24, 2018). 
 
-[intro from realtimeboard]: https://realtimeboard.com/blog/templates-service-design-personas-service-blueprint/
-[servicedesigntools]: http://www.servicedesigntools.org/tools/35
-[Designing Service That Deliver]: https://strategicdesignthinking.files.wordpress.com/2012/11/hbr-shostackpdf.pdf
-[Service Blueprinting: A Practical Technique for Service Innovation]: https://paulallen.ca/documents/2014/06/service-blueprinting-a-practical-technique-for-service-innovation.pdf/
-[中文介紹]: https://www.nngroup.com/articles/service-design-101/	"mbalib"
-[中文介紹]: https://mymkc.com/article/content/21446	"ＭＫＣ知識管理中心"
-
-
-
-
-
-
+"Blueprint." In Servicedesigntools, http://www.servicedesigntools.org/tools/35 (Date visited: December 24, 2018). 
 
 
 
